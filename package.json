@@ -57,7 +57,7 @@
     "lint-staged": "^6.0.0",
     "mobx": "^6.3.3",
     "mobx-react-lite": "^3.2.1",
-    "prettier": "^2.4.1",
+    "prettier": "^3.10.1",
     "raf": "^3.4.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
